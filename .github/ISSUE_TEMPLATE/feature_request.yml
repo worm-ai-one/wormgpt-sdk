@@ -1,0 +1,11 @@
+name: Feature / Blueprint Request
+description: Propose a new blueprint, skill playbook, UI component, or SDK helper
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the addition and why it helps engineers or security teams.
+    validations:
+      required: true
