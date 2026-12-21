@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="cyberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="1"/>
+      <stop offset="52%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Abyss Cyber Frame -->
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="#03060C" stroke="url(#rimGrad)" stroke-width="10"/>
+  <rect x="36" y="36" width="440" height="440" rx="86" fill="#070D19" stroke="#1E3A5F" stroke-width="3"/>
+
+  <!-- Endoskeleton Circuit Crossbeams -->
+  <g stroke="#2A3B5C" stroke-width="16" stroke-linecap="round" fill="none">
+    <line x1="94" y1="406" x2="418" y2="124"/>
+    <line x1="418" y1="406" x2="94" y2="124"/>
+  </g>
+  <g fill="#03060C" stroke="#00D4FF" stroke-width="6">
+    <circle cx="94" cy="406" r="14"/>
+    <circle cx="418" cy="124" r="14"/>
+    <circle cx="418" cy="406" r="14"/>
+    <circle cx="94" cy="124" r="14"/>
+  </g>
+
+  <!-- Angular Terminator Cyber Skull -->
+  <polygon points="256,72 368,124 394,228 352,306 332,378 180,378 160,306 118,228 144,124"
+           fill="url(#metalGrad)" stroke="#03060C" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="154,284 198,308 184,354" fill="#0D1526"/>
+  <polygon points="358,284 314,308 328,354" fill="#0D1526"/>
+
+  <!-- Right Socket (Brushed Steel Visor) -->
+  <polygon points="282,190 348,176 340,236 286,236" fill="#03060C" stroke="#2A3B5C" stroke-width="3"/>
+  <line x1="292" y1="208" x2="334" y2="202" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Left Terminator Electric-Blue Optical Core -->
+  <circle cx="200" cy="210" r="52" fill="url(#cyberGlow)"/>
+  <polygon points="164,176 230,190 226,236 172,236" fill="#03060C" stroke="#00D4FF" stroke-width="4"/>
+  <circle cx="200" cy="210" r="17" fill="#00D4FF"/>
+  <circle cx="200" cy="210" r="7" fill="#E0F2FE"/>
+
+  <!-- Nasal Vent -->
+  <polygon points="256,240 274,282 238,282" fill="#03060C"/>
+
+  <!-- Mechanical Jaw Grille -->
+  <g fill="#03060C">
+    <rect x="200" y="320" width="16" height="46" rx="3"/>
+    <rect x="228" y="320" width="16" height="46" rx="3"/>
+    <rect x="256" y="320" width="16" height="46" rx="3"/>
+    <rect x="284" y="320" width="16" height="46" rx="3"/>
+  </g>
+
+  <!-- Neural Energy Worm Conduit Across Brow -->
+  <path d="M 114 168 C 165 108, 235 126, 266 154 C 302 184, 348 164, 398 118"
+        fill="none" stroke="#1D4ED8" stroke-width="22" stroke-linecap="round"/>
+  <path d="M 114 168 C 165 108, 235 126, 266 154 C 302 184, 348 164, 398 118"
+        fill="none" stroke="#00D4FF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 114 168 C 165 108, 235 126, 266 154 C 302 184, 348 164, 398 118"
+        fill="none" stroke="#E0F2FE" stroke-width="3" stroke-dasharray="10 14" stroke-linecap="round"/>
+  <circle cx="398" cy="118" r="15" fill="#00D4FF" stroke="#03060C" stroke-width="4"/>
+  <circle cx="403" cy="114" r="4" fill="#FFFFFF"/>
+</svg>

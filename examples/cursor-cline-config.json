@@ -1,0 +1,12 @@
+{
+  "provider": "openai-compatible",
+  "baseURL": "https://api.worm-ai.one/v1",
+  "apiKey": "sk-worm-REPLACE_WITH_YOUR_KEY",
+  "defaultModel": "WormGPT-6.5-Turbo",
+  "models": [
+    "WormGPT-6.5-Turbo",
+    "WormGPT-Apex-Sec",
+    "WormGPT-Pro-Thinking",
+    "WormGPT-Ultra4"
+  ]
+}

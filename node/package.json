@@ -1,0 +1,12 @@
+{
+  "name": "@worm-ai-one/sdk",
+  "version": "1.0.0",
+  "description": "Official zero-dependency Node.js SDK for the WormGPT OpenAI-compatible API",
+  "type": "module",
+  "main": "./index.mjs",
+  "license": "MIT",
+  "homepage": "https://docs.worm-ai.one",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
